@@ -37,7 +37,7 @@ I'm a **Web Developer** based in New Delhi, India, passionate about crafting res
 - **[Personal Portfolio](https://www.dilipmaurya.in)**: Built with Next.js, showcasing modern UI/UX and Framer Motion animations.  
 - **[Pradhanmantri Sangrahalaya](https://www.pmsangrahalaya.gov.in/)**: A Laravel-based website featuring a ticket booking system and payment integration. I contributed to the frontend development of this website.  
 
-[Explore all projects](https://www.dilipmaurya.in/work)
+[Explore all projects](https://www.dilipmaurya.in/#work)
 
 ## 📊 GitHub Stats
 
