@@ -34,7 +34,7 @@ I'm a **Web Developer** based in New Delhi, India, passionate about crafting res
 ## 🚀 Featured Projects
 
 - **[Paly Choirs](https://palychoirs.com/)**: Rebuilding an 80-year Palo Alto choral program’s web presence from the ground up. 
-- **[Personal Portfolio](https://www.dilipmaurya.in](https://www.dilipmaurya.in/?utm_source=github&utm_medium=profile&utm_campaign=portfolio
+- **[Personal Portfolio](https://www.dilipmaurya.in/?utm_source=github&utm_medium=profile&utm_campaign=portfolio
 )**: Built with Next.js, showcasing modern UI/UX and Framer Motion animations.  
 - **[Shalom Packers and Movers](https://www.shalompackers.in/)**: From a 1-page starter to a 45+ page programmatic local SEO engine, using Hugo.  
 
