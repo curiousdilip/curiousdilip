@@ -34,7 +34,7 @@ I'm a **Web Developer** based in New Delhi, India, passionate about crafting res
 ## 🚀 Featured Projects
 
 - **[MPAA Academy](https://www.mpaa.ac.uk/)**: A responsive WordPress site with custom animations, form automation, VPS hosting, and SEO optimization.  
-- **[Personal Portfolio]([https://www.dilipmaurya.in](https://www.dilipmaurya.in/?utm_source=github&utm_medium=profile&utm_campaign=portfolio
+- **[Personal Portfolio](https://www.dilipmaurya.in](https://www.dilipmaurya.in/?utm_source=github&utm_medium=profile&utm_campaign=portfolio
 ))**: Built with Next.js, showcasing modern UI/UX and Framer Motion animations.  
 - **[Pradhanmantri Sangrahalaya](https://www.pmsangrahalaya.gov.in/)**: A Laravel-based website featuring a ticket booking system and payment integration. I contributed to the frontend development of this website.  
 
