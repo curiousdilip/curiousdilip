@@ -58,5 +58,6 @@ I'm a **Web Developer** based in New Delhi, India, passionate about crafting res
   <a href="https://www.linkedin.com/in/curiousdilip/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn"/></a>
   <a href="https://github.com/curiousdilip" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://codepen.io/curiousdilip" target="_blank"><img src="https://img.shields.io/badge/CodePen-white?&logo=codepen&logoColor=black" alt="Codepen"/></a>
-  <a href="https://x.com/curiousdilip/" target="_blank"><img src="https://img.shields.io/badge/Twitter-%23000000.svg?logo=X&logoColor=white" alt="Codepen"/></a>
+  <a href="https://x.com/curiousdilip/" target="_blank"><img src="https://img.shields.io/badge/Twitter-%23000000.svg?logo=X&logoColor=white" alt="Twitter"/></a>
+   <a href="https://www.pexels.com/@curiousdilip/" target="_blank"><img src="https://img.shields.io/badge/Pexels-%23000000.svg?logo=X&logoColor=white" alt="pexels"/></a>
 </p>
